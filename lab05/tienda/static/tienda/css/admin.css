@@ -1,0 +1,26 @@
+/* Versión más suave */
+
+#header {
+    background-color: #d35400;
+}
+
+.module caption {
+    background-color: #e67e22;
+}
+
+.button, input[type=submit] {
+    background-color: #e67e22;
+}
+
+body {
+    background-color: #fff8f0;
+}
+
+a:link, a:visited {
+    color: #d35400;
+}
+
+#changelist table thead th {
+    background-color: #ffe8d6;
+    color: #8b4513;
+}
